@@ -1,0 +1,51 @@
+init begins
+[WARN]  fix extrinsic param 
+Synchronized sensors, fix time offset: 0
+ROW: 480 COL: 752 
+reading paramerter of camera /home/kyle/Documents/GitHub/vins-fusion-imx95/upstream/VINS-Fusion/config/euroc/cam0_mei.yaml
+reading paramerter of camera /home/kyle/Documents/GitHub/vins-fusion-imx95/upstream/VINS-Fusion/config/euroc/cam1_mei.yaml
+[driver] loading IMU...
+[driver] imu=36820 samples, frames=50
+[WARN] gyroscope bias initial calibration -0.000887231     0.018881    0.0916721
+Initialization finish!
+[vins] solve=0ms  pos=[-0.00649125  0.00713621   -0.233285]  vel|=0.416453  pathlen=0.233484
+=== DRIVER SUMMARY ===
+frames=50 wall_s=1.07093 effective_fps=46.6882
+optimizations=40 final_pathlen_m≈(see solve stats)
+frame_mean_ms=18.7016
+frame_median_ms=20.1555
+frame_min_ms=5.52127
+frame_max_ms=28.0503
+frame_p95_ms=27.2873
+implied_max_fps_median=49.6142
+=== VINS-FUSION SOLVE STATS (n=40 optimizations) ===
+solve_mean_ms=0
+solve_median_ms=0
+solve_min_ms=0
+solve_max_ms=0
+solve_p95_ms=0
+final_pathlen_m=1.17256
+trajectory written to /tmp/vins_trajectory.tum
+	Command being timed: "timeout 120 ./vins_euroc /home/kyle/Documents/GitHub/vins-fusion-imx95/upstream/VINS-Fusion/config/euroc/euroc_stereo_imu_config_st.yaml /home/kyle/Documents/GitHub/orbslam3-imx95/datasets/MH_01/mav0 50"
+	User time (seconds): 2.87
+	System time (seconds): 0.37
+	Percent of CPU this job got: 286%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 89740
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 123318
+	Voluntary context switches: 8119
+	Involuntary context switches: 3251
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 48
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

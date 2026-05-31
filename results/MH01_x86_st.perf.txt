@@ -1,0 +1,53 @@
+# started on Sat May 30 22:16:31 2026
+
+
+ Performance counter stats for '/home/kyle/Documents/GitHub/vins-fusion-imx95/standalone/build/vins_euroc /home/kyle/Documents/GitHub/vins-fusion-imx95/upstream/VINS-Fusion/config/euroc/euroc_stereo_imu_config_st.yaml /home/kyle/Documents/GitHub/orbslam3-imx95/datasets/MH_01/mav0 0':
+
+        214,099.65 msec task-clock                       #    3.248 CPUs utilized             
+           756,137      context-switches                 #    3.532 K/sec                     
+            42,264      cpu-migrations                   #  197.403 /sec                      
+         7,509,591      page-faults                      #   35.075 K/sec                     
+   886,940,382,403      cpu_atom/cycles/                 #    4.143 GHz                         (14.12%)
+ 1,130,617,473,349      cpu_core/cycles/                 #    5.281 GHz                         (22.25%)
+   967,567,050,792      cpu_atom/instructions/           #    1.09  insn per cycle              (16.41%)
+ 2,002,472,396,267      cpu_core/instructions/           #    1.77  insn per cycle              (26.65%)
+    92,691,257,765      cpu_atom/branches/               #  432.935 M/sec                       (16.37%)
+   220,173,772,703      cpu_core/branches/               #    1.028 G/sec                       (31.10%)
+       698,139,849      cpu_atom/branch-misses/          #    0.75% of all branches             (16.42%)
+     2,506,353,508      cpu_core/branch-misses/          #    1.14% of all branches             (35.53%)
+             TopdownL1 (cpu_core)                 #     50.2 %  tma_backend_bound      
+                                                  #      4.8 %  tma_bad_speculation    
+                                                  #     12.6 %  tma_frontend_bound     
+                                                  #     32.5 %  tma_retiring             (40.01%)
+             TopdownL1 (cpu_atom)                 #      2.2 %  tma_bad_speculation    
+                                                  #     28.9 %  tma_retiring             (16.44%)
+                                                  #     44.4 %  tma_backend_bound      
+                                                  #     44.4 %  tma_backend_bound_aux  
+                                                  #     24.4 %  tma_frontend_bound       (16.40%)
+   512,417,787,143      L1-dcache-loads                  #    2.393 G/sec                       (14.42%)
+   501,304,826,931      L1-dcache-loads                  #    2.341 G/sec                       (44.38%)
+   <not supported>      L1-dcache-load-misses                                                 
+     5,876,544,080      L1-dcache-load-misses            #    1.17% of all L1-dcache accesses   (44.41%)
+   135,971,929,071      LLC-loads                        #  635.087 M/sec                       (14.57%)
+     1,121,187,463      LLC-loads                        #    5.237 M/sec                       (44.42%)
+    78,684,100,052      LLC-load-misses                  #   57.87% of all LL-cache accesses    (14.46%)
+       106,864,166      LLC-load-misses                  #    9.53% of all LL-cache accesses    (44.39%)
+   275,291,247,479      L1-icache-loads                  #    1.286 G/sec                       (14.33%)
+   <not supported>      L1-icache-loads                                                       
+    76,526,022,557      L1-icache-load-misses            #   27.80% of all L1-icache accesses   (14.25%)
+     2,624,727,114      L1-icache-load-misses                                                   (17.78%)
+   404,002,609,592      dTLB-loads                       #    1.887 G/sec                       (14.24%)
+   502,183,663,422      dTLB-loads                       #    2.346 G/sec                       (17.75%)
+    73,921,391,243      dTLB-load-misses                 #   18.30% of all dTLB cache accesses  (14.14%)
+       142,212,502      dTLB-load-misses                 #    0.03% of all dTLB cache accesses  (17.75%)
+   <not supported>      iTLB-loads                                                            
+   <not supported>      iTLB-loads                                                            
+   111,059,977,214      iTLB-load-misses                                                        (14.05%)
+        29,886,465      iTLB-load-misses                                                        (17.78%)
+
+      65.918211125 seconds time elapsed
+
+     190.158518000 seconds user
+      25.186223000 seconds sys
+
+

@@ -1,0 +1,14 @@
+upstream/
+datasets/
+*.zip
+*.bag
+*.cpio.gz
+*.so
+*.o
+standalone/build/
+results/*.work/
+# qemu_work: track ONLY the scripts; everything else is large/reproducible build output
+qemu_work/*
+!qemu_work/aarch64-toolchain.cmake
+!qemu_work/build_vins_initramfs.sh
+!qemu_work/boot.sh

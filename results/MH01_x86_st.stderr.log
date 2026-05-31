@@ -1,0 +1,124 @@
+init begins
+[WARN]  fix extrinsic param 
+Synchronized sensors, fix time offset: 0
+ROW: 480 COL: 752 
+reading paramerter of camera /home/kyle/Documents/GitHub/vins-fusion-imx95/upstream/VINS-Fusion/config/euroc/cam0_mei.yaml
+reading paramerter of camera /home/kyle/Documents/GitHub/vins-fusion-imx95/upstream/VINS-Fusion/config/euroc/cam1_mei.yaml
+[driver] loading IMU...
+[driver] imu=36820 samples, frames=3682
+[WARN] gyroscope bias initial calibration -0.000887231     0.018881    0.0916721
+Initialization finish!
+[vins] solve=0ms  pos=[-0.00649125  0.00713621   -0.233285]  vel|=0.416453  pathlen=0.233484
+[vins] solve=0ms  pos=[-0.00297981  0.00725098   0.0125666]  vel|=0.652045  pathlen=1.45329
+[vins] solve=0ms  pos=[ 0.0240498 -0.0164635   0.120559]  vel|=0.503505  pathlen=2.62046
+[vins] solve=0ms  pos=[ 0.0187411  -0.208359 -0.0891644]  vel|=0.386351  pathlen=3.13206
+[vins] solve=0ms  pos=[ -0.150052   0.234194 -0.0686153]  vel|=0.0468784  pathlen=3.92158
+[vins] solve=0ms  pos=[ 0.182384 -0.166256 -0.103521]  vel|=0.430698  pathlen=4.65281
+[vins] solve=0ms  pos=[0.0858156 0.0508785 -0.139206]  vel|=0.679667  pathlen=6.12048
+[vins] solve=0ms  pos=[0.0906454 0.0138468 -0.124677]  vel|=0.254925  pathlen=7.29417
+[vins] solve=0ms  pos=[  0.124629 -0.0178247  -0.353069]  vel|=0.0146504  pathlen=7.84306
+[vins] solve=0ms  pos=[  0.124219 -0.0180812  -0.353109]  vel|=0.0184154  pathlen=7.84622
+[vins] solve=0ms  pos=[  0.124279 -0.0180904   -0.35318]  vel|=0.0164299  pathlen=7.84742
+[vins] solve=0ms  pos=[  0.124265 -0.0180956  -0.353211]  vel|=0.0136605  pathlen=7.84806
+[vins] solve=0ms  pos=[  0.124929 -0.0176519  -0.353403]  vel|=0.00400656  pathlen=7.84944
+[vins] solve=0ms  pos=[  0.125226 -0.0183171  -0.353612]  vel|=0.00669594  pathlen=7.85907
+[vins] solve=0ms  pos=[  0.125135 -0.0181722  -0.353617]  vel|=0.00364463  pathlen=7.86205
+[vins] solve=0ms  pos=[ 0.125135 -0.018167 -0.353622]  vel|=0.00360991  pathlen=7.86267
+[vins] solve=0ms  pos=[   0.12506 -0.0181846  -0.353624]  vel|=0.00377296  pathlen=7.86377
+[vins] solve=0ms  pos=[  0.125131 -0.0182428  -0.353575]  vel|=0.00536741  pathlen=7.8653
+[vins] solve=0ms  pos=[0.0632571 -0.116289 -0.270493]  vel|=0.264742  pathlen=8.03127
+[vins] solve=0ms  pos=[ 0.127228 -0.190352 0.0326121]  vel|=0.185627  pathlen=8.56497
+[vins] solve=0ms  pos=[ 0.596952 -0.772602  0.074716]  vel|=0.562915  pathlen=9.42611
+[vins] solve=0ms  pos=[    1.6947    -1.3317 0.00729127]  vel|=0.456891  pathlen=10.7104
+[vins] solve=0ms  pos=[   3.28634   -1.57056 -0.0319017]  vel|=0.657501  pathlen=12.3347
+[vins] solve=0ms  pos=[ 4.88082 -1.75791 0.255239]  vel|=0.545386  pathlen=14.0152
+[vins] solve=0ms  pos=[  6.3797 -1.84712 0.170236]  vel|=0.603397  pathlen=15.5933
+[vins] solve=0ms  pos=[ 7.22992 -2.08966 0.105482]  vel|=0.217821  pathlen=16.5317
+[vins] solve=0ms  pos=[    8.1992   -2.48556 -0.0726869]  vel|=0.63077  pathlen=17.6699
+[vins] solve=0ms  pos=[ 10.0557 -3.21859  0.13749]  vel|=0.621888  pathlen=19.7277
+[vins] solve=0ms  pos=[  10.326 -4.34129 0.354478]  vel|=0.403213  pathlen=21.073
+[vins] solve=0ms  pos=[ 9.42817 -4.65529 0.197225]  vel|=0.538608  pathlen=22.1433
+[vins] solve=0ms  pos=[ 8.46482 -4.87894 0.255838]  vel|=0.393057  pathlen=23.2163
+[vins] solve=0ms  pos=[  7.23946  -4.14838 0.0818703]  vel|=0.765215  pathlen=24.704
+[vins] solve=0ms  pos=[  5.84517  -3.53713 -0.417848]  vel|=0.461035  pathlen=26.3656
+[vins] solve=0ms  pos=[  6.21558  -3.55578 -0.869796]  vel|=0.378652  pathlen=27.2939
+[vins] solve=0ms  pos=[ 7.03657 -4.30817 -1.24026]  vel|=0.781828  pathlen=28.6898
+[vins] solve=0ms  pos=[ 8.40154 -5.05698 -1.11234]  vel|=0.469771  pathlen=30.2795
+[vins] solve=0ms  pos=[ 9.65507 -5.69338 -1.30532]  vel|=0.481423  pathlen=31.8215
+[vins] solve=0ms  pos=[  7.37528  -4.46821 -0.729176]  vel|=0.476993  pathlen=34.7122
+[vins] solve=0ms  pos=[ 8.02721 -4.90884 -1.04759]  vel|=0.749249  pathlen=35.8575
+[vins] solve=0ms  pos=[ 10.0079 -5.43104  -1.3267]  vel|=0.584696  pathlen=37.9971
+[vins] solve=0ms  pos=[ 10.6637 -5.20729 -1.02972]  vel|=0.414432  pathlen=38.9709
+[vins] solve=0ms  pos=[  9.29238  -4.18883 -0.922461]  vel|=0.759249  pathlen=40.7127
+[vins] solve=0ms  pos=[  7.51247  -3.36851 -0.913671]  vel|=0.781308  pathlen=42.7038
+[vins] solve=0ms  pos=[  5.89714  -2.87422 -0.974802]  vel|=0.582591  pathlen=44.414
+[vins] solve=0ms  pos=[ 4.82141 -2.39542 -1.15839]  vel|=0.333431  pathlen=45.7852
+[vins] solve=0ms  pos=[  5.65243  -3.11905 -0.666428]  vel|=0.790427  pathlen=47.3977
+[vins] solve=0ms  pos=[  6.14388  -3.39353 -0.393593]  vel|=0.273477  pathlen=48.2254
+[vins] solve=0ms  pos=[   6.2073  -3.32039 -0.362815]  vel|=0.431479  pathlen=48.7688
+[vins] solve=0ms  pos=[  5.49924  -2.79113 -0.571907]  vel|=0.322996  pathlen=49.7505
+[vins] solve=0ms  pos=[ 5.28384 -3.44336 -1.01826]  vel|=0.545365  pathlen=50.6901
+[vins] solve=0ms  pos=[ 5.78866 -4.41203 -1.36205]  vel|=0.799173  pathlen=51.9023
+[vins] solve=0ms  pos=[ 7.59997 -5.51705 -1.35305]  vel|=0.99173  pathlen=54.0648
+[vins] solve=0ms  pos=[ 9.44043 -6.18296  -1.5515]  vel|=0.728027  pathlen=56.0976
+[vins] solve=0ms  pos=[ 10.2884 -5.35581 -1.45163]  vel|=0.680368  pathlen=57.6168
+[vins] solve=0ms  pos=[   9.1107  -4.25434 -0.980635]  vel|=0.459976  pathlen=59.372
+[vins] solve=0ms  pos=[   8.1194  -4.08484 -0.922516]  vel|=0.607725  pathlen=60.4277
+[vins] solve=0ms  pos=[ 6.78425 -3.39584 -1.15204]  vel|=0.520259  pathlen=61.9795
+[vins] solve=0ms  pos=[  5.9415 -3.51151 -1.25639]  vel|=0.388649  pathlen=62.8714
+[vins] solve=0ms  pos=[ 5.05209 -3.43718 -1.04187]  vel|=0.475627  pathlen=63.8673
+[vins] solve=0ms  pos=[  4.55915  -3.43031 -0.617425]  vel|=0.457009  pathlen=64.5839
+[vins] solve=0ms  pos=[ 3.50126 -2.95308  -0.3458]  vel|=0.575457  pathlen=65.8306
+[vins] solve=0ms  pos=[  2.94004  -2.74939 -0.442039]  vel|=0.409374  pathlen=66.5943
+[vins] solve=0ms  pos=[  1.75173  -2.24029 -0.210509]  vel|=0.430838  pathlen=67.9304
+[vins] solve=0ms  pos=[  1.17536  -1.66369 0.0206415]  vel|=0.385614  pathlen=68.8401
+[vins] solve=0ms  pos=[   1.19821   -1.79896 -0.0171273]  vel|=0.323457  pathlen=69.4907
+[vins] solve=0ms  pos=[  1.21149  -2.06231 -0.679038]  vel|=0.232716  pathlen=70.2551
+[vins] solve=0ms  pos=[ 1.80577 -2.52015 -1.73288]  vel|=0.472129  pathlen=71.6042
+[vins] solve=0ms  pos=[ 2.13044 -2.42703 -1.51916]  vel|=0.436202  pathlen=72.3059
+[vins] solve=0ms  pos=[  2.45208  -2.42091 -0.984615]  vel|=0.191602  pathlen=73.0012
+[vins] solve=0ms  pos=[  2.30185  -2.19742 0.0130639]  vel|=0.25457  pathlen=74.069
+[vins] solve=0ms  pos=[  1.9035 -1.62277 0.128896]  vel|=0.659679  pathlen=74.8662
+[vins] solve=0ms  pos=[ 0.630206 -0.389075   0.26962]  vel|=0.827891  pathlen=76.6633
+[vins] solve=0ms  pos=[0.0101678  0.420638  0.155445]  vel|=0.13704  pathlen=77.8424
+[vins] solve=0ms  pos=[-0.0949331   0.655819 -0.0310332]  vel|=0.355024  pathlen=78.3058
+=== DRIVER SUMMARY ===
+frames=3682 wall_s=65.8532 effective_fps=55.9123
+optimizations=3672 final_pathlen_m≈(see solve stats)
+frame_mean_ms=15.336
+frame_median_ms=15.5496
+frame_min_ms=3.85777
+frame_max_ms=98.9815
+frame_p95_ms=22.2564
+implied_max_fps_median=64.3104
+=== VINS-FUSION SOLVE STATS (n=3672 optimizations) ===
+solve_mean_ms=0
+solve_median_ms=0
+solve_min_ms=0
+solve_max_ms=0
+solve_p95_ms=0
+final_pathlen_m=78.479
+trajectory written to /tmp/vins_trajectory.tum
+	Command being timed: "perf stat -d -d -o /home/kyle/Documents/GitHub/vins-fusion-imx95/results/MH01_x86_st.perf.txt -- /home/kyle/Documents/GitHub/vins-fusion-imx95/standalone/build/vins_euroc /home/kyle/Documents/GitHub/vins-fusion-imx95/upstream/VINS-Fusion/config/euroc/euroc_stereo_imu_config_st.yaml /home/kyle/Documents/GitHub/orbslam3-imx95/datasets/MH_01/mav0 0"
+	User time (seconds): 190.16
+	System time (seconds): 25.19
+	Percent of CPU this job got: 326%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:05.96
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 114336
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 7511109
+	Voluntary context switches: 528101
+	Involuntary context switches: 228143
+	Swaps: 0
+	File system inputs: 32
+	File system outputs: 1128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

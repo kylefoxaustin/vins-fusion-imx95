@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
 # [vins-fusion-imx95] x86 run harness for the standalone no-ROS VINS-Fusion driver.
 # Captures: wall time, Max RSS, overall CPU%, per-thread CPU (top -H), solve-time stats
 # (driver stderr), and optionally perf stat (IPC, cache-misses, branch-misses).

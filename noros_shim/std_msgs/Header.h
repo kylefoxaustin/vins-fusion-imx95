@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 // [no-ROS shim] minimal std_msgs::Header
 #pragma once
 #include <ros/ros.h>

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
 # [vins-fusion-imx95] Assemble an initramfs that runs the no-ROS VINS-Fusion stereo-inertial
 # driver headless in qemu-imx95. Mirrors the candidate-1 (ORB-SLAM3) pattern: extend the booting
 # Yocto glibc trim with the cross-built binary + lib dependency-closure + EuRoC stereo+IMU subset +

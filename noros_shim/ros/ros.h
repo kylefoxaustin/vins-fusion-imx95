@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 // [vins-fusion-imx95 no-ROS shim] Minimal stand-in for ros/ros.h so VINS-Fusion's core
 // (estimator, factors, initial, feature tracker) builds and runs WITHOUT a ROS install.
 // Provides: logging macros (printf/stream), ros::Time, ros::NodeHandle. Output-side ROS

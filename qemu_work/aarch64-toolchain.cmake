@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 # [vins-fusion-imx95] aarch64 cross toolchain — reuses candidate-1's Yocto sysroot (read-only),
 # adds Eigen (arch-independent host headers) + the no-ROS shim. glibc-skew handled at link with
 # -Wl,--allow-shlib-undefined (target glibc 2.41 > toolchain 2.35), per candidate-1 lessons.

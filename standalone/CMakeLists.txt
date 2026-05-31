@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 # [vins-fusion-imx95] Standalone, no-ROS build of VINS-Fusion stereo-inertial.
 # Builds camera_models + the vins_estimator core (with the ROS logging shim + stub
 # visualization layer) + a file-driven EuRoC driver. No catkin / no ROS.

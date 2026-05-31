@@ -1,3 +1,4 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 # VINS-Fusion — build, characterization, and i.MX 95 (qemu-imx95) port log
 (VINS-Fusion stereo-inertial SLAM: x86 baseline + headless cross-compile to NXP i.MX 95 / qemu-imx95.)
 

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 // [vins-fusion-imx95] Standalone no-ROS driver: runs VINS-Fusion stereo-inertial on an
 // EuRoC ASL sequence (cam0 + cam1 + imu0), driving the Estimator API directly.
 // Usage: vins_euroc <config.yaml> <mav0_dir> [n_frames]

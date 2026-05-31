@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
 # [vins-fusion-imx95] non-modifying qemu-imx95 launch wrapper (reuses candidate-1 host artifacts +
 # the existing v1.x qemu build, read-only). -m 8G; INITRD overridable. cpuidle.off=1 required.
 set -u
